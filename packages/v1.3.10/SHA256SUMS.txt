@@ -1,0 +1,3 @@
+a2be6091a36fa10b5c47bfad953abb5a25156eb1115f9f1da19f74b38d7ead6b  PCDetective.exe
+a120587aa81fd77136f5b3181b5e0ff35e0f22ffb3a77774a199d5d7e334827b  PCDetective-Windows-x64.zip
+b4c126978c9cda6db5b3c68f84290e0a33f6604cb7cfe79b96d4c68fdb52229e  latest.json

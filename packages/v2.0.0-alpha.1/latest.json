@@ -1,0 +1,15 @@
+{
+  "product": "PC Detective",
+  "version": "2.0.0",
+  "tag": "v2.0.0-alpha.1",
+  "platform": "windows-x64",
+  "channel": "alpha",
+  "build": 1,
+  "download_url": "https://github.com/TXD0666/PCDetective-Updates/releases/download/v2.0.0-alpha.1/PCDetective-Windows-x64.zip",
+  "release_url": "https://github.com/TXD0666/PCDetective-Updates/releases/tag/v2.0.0-alpha.1",
+  "size_bytes": 5114422,
+  "sha256": "436fc69568345de9c3dc6a7d6abb469d2cf6d0bdc8eb705ab95dd5e91488bdf6",
+  "exe_size": 11724288,
+  "exe_sha256": "dd30b83bdfcf7cdc33d349602553508c06d958c6987aee6357f728d87058628b",
+  "generated_at": "2026-12-29T22:29:41.397845+00:00"
+}
